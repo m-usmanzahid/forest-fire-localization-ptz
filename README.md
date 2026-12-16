@@ -1,5 +1,9 @@
 # Forest Fire Localization from a Fixed PTZ Camera
 
+Turns a smoke pixel from a fixed PTZ camera into the latitude and longitude of the fire's origin, so a response team knows where to go. Built at the Computer Vision and Graphics Lab, LUMS, under Dr. Murtaza Taj, for a forest-fire early-warning system developed with WWF-Pakistan.
+
+**Result:** about 500 m localization error at 20 km range.
+
 ## 1. Purpose
 
 This repository implements a geometry-based pipeline to estimate ground coordinates (latitude/longitude) of a fire or smoke origin observed in a fixed PTZ camera feed. It works on extracted PNG frames using:
